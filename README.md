@@ -1,6 +1,6 @@
 # Hi 👋, I'm Amarrnath Reddy Junnu
 
-🎓 Aspiring Software Developer
+🎓 Aspiring Senior Software Data Analyst
 💻 Passionate about Technology
 🚀 Learning and Building Projects
 
