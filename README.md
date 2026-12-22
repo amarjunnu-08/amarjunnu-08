@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi 👋, I'm Amarrnath Reddy Junnu
 
-<!--
-**amarjunnu-08/amarjunnu-08** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Aspiring Software Developer
+💻 Passionate about Technology
+🚀 Learning and Building Projects
 
-Here are some ideas to get you started:
+## 👨‍💻 About Me
+- 🔭 Currently working on personal projects
+- 🌱 Learning Python, SQL, Gen AI, Agentic AI and Web Development
+- 🎯 Goal: Become a AI Engineer
+- 📫 Email: amarjunnu@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technical Skills
+- Python
+- SQL
+- Power BI
+- Fabric
+- Git & GitHub
+
+## 🚀 My Projects
+
+### 1. Portfolio Website
+Personal portfolio using HTML and CSS.
+
+### 2. Python Project
+A beginner-friendly Python application.
+
+### 3. SQL Project
+Database analysis using SQL.
+
+## 📫 Connect With Me
+LinkedIn: Your LinkedIn URL
